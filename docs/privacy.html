@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Timer Pill: App Timer Overlay</title>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --surface: #161920;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #5eead4;
+      --border: #262b36;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px 64px;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+    }
+    h1 { margin-top: 0; font-size: 1.8rem; }
+    h2 { margin-top: 28px; font-size: 1.15rem; color: var(--accent); }
+    p, li { color: var(--text); }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 24px; }
+    a { color: var(--accent); }
+    ul { padding-left: 20px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta">
+      <strong>App:</strong> Timer Pill: App Timer Overlay (<code>com.timeroverlay.app</code>)<br />
+      <strong>Effective Date:</strong> December 10, 2026
+    </p>
+
+    <h2>1. Summary</h2>
+    <p>
+      Timer Pill is an offline-first Android utility. We do <strong>not</strong> collect, store,
+      sell, or transmit any personal data, app usage history, or device identifiers. The app contains
+      <strong>zero ads</strong>, <strong>zero analytics SDKs</strong>, and connects to <strong>zero
+      backend servers</strong>.
+    </p>
+
+    <h2>2. Permissions &amp; On-Device Processing</h2>
+    <p>
+      To provide a real-time floating countdown timer over apps you choose to track, Timer Pill
+      requests the following Android permissions:
+    </p>
+    <ul>
+      <li>
+        <strong>Usage Access (<code>PACKAGE_USAGE_STATS</code>):</strong> Used solely on your device
+        to detect which app is currently in the foreground and calculate today's elapsed usage time
+        for your configured timers. This data never leaves your device.
+      </li>
+      <li>
+        <strong>Display Over Other Apps (<code>SYSTEM_ALERT_WINDOW</code>):</strong> Used solely to
+        render the non-interactive floating countdown pill in the screen position you select.
+      </li>
+      <li>
+        <strong>Installed Launchable Apps (<code>&lt;queries&gt;</code>):</strong> Used locally to
+        display your installed apps in the timer picker so you can select which apps to track.
+      </li>
+    </ul>
+
+    <h2>3. Local Storage</h2>
+    <p>
+      Your configured app timers, overlay appearance settings (position, size, opacity, overtime
+      behavior), and cached Pro unlock status are stored locally on your device using Android
+      Jetpack DataStore. Uninstalling the app removes this local data.
+    </p>
+
+    <h2>4. In-App Purchases</h2>
+    <p>
+      Optional one-time upgrades (<code>pro_unlimited_timers</code>) are processed directly by
+      Google Play Billing. We do not receive or store your payment information. Google's handling
+      of purchase data is governed by the
+      <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a>.
+    </p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>
+      Because Timer Pill does not collect any personal information from anyone, it does not
+      knowingly collect personal information from children under 13.
+    </p>
+
+    <h2>6. Changes to This Policy</h2>
+    <p>
+      If we ever update this Privacy Policy, we will post the revised version on this page with an
+      updated effective date.
+    </p>
+
+    <h2>7. Contact</h2>
+    <p>
+      If you have questions about this Privacy Policy, please contact:
+      <a href="mailto:juan@vermill.io">juan@vermill.io</a>.
+    </p>
+  </main>
+</body>
+</html>

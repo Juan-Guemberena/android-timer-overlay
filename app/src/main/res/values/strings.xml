@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Timer Pill</string>
+    <string name="notification_channel_name">Floating Timer Overlay</string>
+    <string name="notification_channel_description">Keeps the floating app-timer pill active while tracked apps are in use.</string>
+    <string name="notification_title">Timer Pill Active</string>
+    <string name="notification_text_idle">Monitoring your tracked apps</string>
+    <string name="notification_action_stop">Stop</string>
+</resources>
